@@ -3,9 +3,29 @@
   "notebook_id": "eca774fd-3efe-4a52-b8a3-106b1102ed21",
   "notes": {
     "0dd1e603-907f-4ef7-862d-8e5afd6e909b": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أنظمة",
+            "order": 4.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+          "order": 1.0
+        }
+      },
       "id": "0dd1e603-907f-4ef7-862d-8e5afd6e909b",
       "title": "القانون الإداري",
-      "path": "مقررات الجامعة/أنظمة/القانون الإداري.md",
+      "path": "مقررات الجامعة/أنظمة/القانون الإداري-adb2d0e9b4.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أنظمة/القانون الإداري.md",
@@ -15,9 +35,29 @@
       "lesson": null
     },
     "1c57247d-f9f7-4821-8b9f-6179745edb1e": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أصول الفقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أصول الفقه",
+            "order": 2.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أصول الفقه\"]",
+          "order": 1.0
+        }
+      },
       "id": "1c57247d-f9f7-4821-8b9f-6179745edb1e",
       "title": "أدلة الأحكام 2",
-      "path": "مقررات الجامعة/أصول الفقه/أدلة الأحكام 2.md",
+      "path": "مقررات الجامعة/أصول الفقه/أدلة الأحكام 2-7084904970.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أصول الفقه/أدلة الأحكام 2.md",
@@ -27,9 +67,29 @@
       "lesson": null
     },
     "293cbe05-d80c-4c8c-b73b-3a9d229f0613": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/نحو\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "نحو",
+            "order": 8.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/نحو\"]",
+          "order": 1.0
+        }
+      },
       "id": "293cbe05-d80c-4c8c-b73b-3a9d229f0613",
       "title": "النحو 3",
-      "path": "مقررات الجامعة/نحو/النحو 3.md",
+      "path": "مقررات الجامعة/نحو/النحو 3-7da0640a49.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/نحو/النحو 3.md",
@@ -39,9 +99,29 @@
       "lesson": null
     },
     "35076b8c-e308-43a4-b208-3113962af7f1": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أنظمة",
+            "order": 4.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+          "order": 3.0
+        }
+      },
       "id": "35076b8c-e308-43a4-b208-3113962af7f1",
       "title": "نظام المرافعات الشرعية",
-      "path": "مقررات الجامعة/أنظمة/نظام المرافعات الشرعية.md",
+      "path": "مقررات الجامعة/أنظمة/نظام المرافعات الشرعية-035146d7f3.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أنظمة/نظام المرافعات الشرعية.md",
@@ -51,9 +131,29 @@
       "lesson": null
     },
     "356f29ba-34c7-4d37-a2fe-413d6c948f23": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أنظمة",
+            "order": 4.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+          "order": 2.0
+        }
+      },
       "id": "356f29ba-34c7-4d37-a2fe-413d6c948f23",
       "title": "مذكرة القانون الدولي الخاص",
-      "path": "مقررات الجامعة/أنظمة/مذكرة القانون الدولي الخاص.md",
+      "path": "مقررات الجامعة/أنظمة/مذكرة القانون الدولي الخاص-a57d74d31f.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أنظمة/مذكرة القانون الدولي الخاص.md",
@@ -63,9 +163,29 @@
       "lesson": null
     },
     "39443f8d-b889-494f-80ff-53fa690f8273": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أحاديث الأحكام\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أحاديث الأحكام",
+            "order": 1.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أحاديث الأحكام\"]",
+          "order": 1.0
+        }
+      },
       "id": "39443f8d-b889-494f-80ff-53fa690f8273",
       "title": "أحاديث الأحكام 3",
-      "path": "مقررات الجامعة/أحاديث الأحكام/أحاديث الأحكام 3.md",
+      "path": "مقررات الجامعة/أحاديث الأحكام/أحاديث الأحكام 3-0a8ce71c5e.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أحاديث الأحكام/أحاديث الأحكام 3.md",
@@ -75,9 +195,29 @@
       "lesson": null
     },
     "4788e548-ad37-4a36-bdb0-1267c88d5512": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "فقه",
+            "order": 7.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+          "order": 2.0
+        }
+      },
       "id": "4788e548-ad37-4a36-bdb0-1267c88d5512",
       "title": "مذكرة فقه 3",
-      "path": "مقررات الجامعة/فقه/مذكرة فقه 3.md",
+      "path": "مقررات الجامعة/فقه/مذكرة فقه 3-c716332564.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/فقه/مذكرة فقه 3.md",
@@ -87,9 +227,29 @@
       "lesson": null
     },
     "54f7b94c-adc5-4136-acab-c217e5a16dcb": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/البحث\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "البحث",
+            "order": 3.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/البحث\"]",
+          "order": 1.0
+        }
+      },
       "id": "54f7b94c-adc5-4136-acab-c217e5a16dcb",
       "title": "مذكرة مناهج البحث",
-      "path": "مقررات الجامعة/البحث/مذكرة مناهج البحث.md",
+      "path": "مقررات الجامعة/البحث/مذكرة مناهج البحث-08fa3f1a7b.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/البحث/مذكرة مناهج البحث.md",
@@ -99,9 +259,29 @@
       "lesson": null
     },
     "64494d11-97b9-4eb5-9fbd-b523876edc1c": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/توحيد\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "توحيد",
+            "order": 6.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/توحيد\"]",
+          "order": 1.0
+        }
+      },
       "id": "64494d11-97b9-4eb5-9fbd-b523876edc1c",
       "title": "مذكرة توحيد 3",
-      "path": "مقررات الجامعة/توحيد/مذكرة توحيد 3.md",
+      "path": "مقررات الجامعة/توحيد/مذكرة توحيد 3-fa9b596ad8.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/توحيد/مذكرة توحيد 3.md",
@@ -111,9 +291,29 @@
       "lesson": null
     },
     "6bfc26fc-cabc-4065-ad2f-abdb11471311": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/نحو\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "نحو",
+            "order": 8.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/نحو\"]",
+          "order": 2.0
+        }
+      },
       "id": "6bfc26fc-cabc-4065-ad2f-abdb11471311",
       "title": "مذكرة نحو 2",
-      "path": "مقررات الجامعة/نحو/مذكرة نحو 2.md",
+      "path": "مقررات الجامعة/نحو/مذكرة نحو 2-d0a442a473.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/نحو/مذكرة نحو 2.md",
@@ -123,9 +323,29 @@
       "lesson": null
     },
     "6ca14ee1-9aaf-46a4-b385-ff096b37f4f0": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "فقه",
+            "order": 7.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+          "order": 3.0
+        }
+      },
       "id": "6ca14ee1-9aaf-46a4-b385-ff096b37f4f0",
       "title": "مذكرة فقه 4",
-      "path": "مقررات الجامعة/فقه/مذكرة فقه 4.md",
+      "path": "مقررات الجامعة/فقه/مذكرة فقه 4-96b4820ff3.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/فقه/مذكرة فقه 4.md",
@@ -135,9 +355,29 @@
       "lesson": null
     },
     "70ad5398-4a01-42f1-bfc9-3564b827248b": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/تفسير\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "تفسير",
+            "order": 5.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/تفسير\"]",
+          "order": 1.0
+        }
+      },
       "id": "70ad5398-4a01-42f1-bfc9-3564b827248b",
       "title": "تفسير آيات الأحكام 2",
-      "path": "مقررات الجامعة/تفسير/تفسير آيات الأحكام 2.md",
+      "path": "مقررات الجامعة/تفسير/تفسير آيات الأحكام 2-6035f03ca8.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/تفسير/تفسير آيات الأحكام 2.md",
@@ -146,10 +386,76 @@
       },
       "lesson": null
     },
+    "7c9b4bcc-abf6-46c9-bb7f-d69746195c60": {
+      "organization": {
+        "folders": [],
+        "location": {
+          "folderId": null,
+          "order": 0.0
+        }
+      },
+      "id": "7c9b4bcc-abf6-46c9-bb7f-d69746195c60",
+      "title": "munazara_shinqeeti_research",
+      "path": "Notes/munazara_shinqeeti_research-64457ec148.md",
+      "origin": {
+        "vaultId": "4406ebab8ccf4d3e09470b575cc31b2de6be529704f5e66ea5207a474d461d14",
+        "path": "munazara_shinqeeti_research.md",
+        "sourceHash": "a8439bae9391bf12887aeba548b95799db62772566e195b1fdfe77ba0c7754fc",
+        "aliases": []
+      },
+      "lesson": null
+    },
+    "bec30a09-e07e-4773-9a42-3dca145a2500": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/نحو\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "نحو",
+            "order": 8.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/نحو\"]",
+          "order": 3.0
+        }
+      },
+      "id": "bec30a09-e07e-4773-9a42-3dca145a2500",
+      "title": "الأبيات المطلوبة",
+      "path": "مقررات الجامعة/نحو/الأبيات المطلوبة-e977ccc4b7.md",
+      "origin": null,
+      "lesson": null
+    },
     "bf7c064d-2d5f-48da-bfa0-ed1e2dd8d489": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أصول الفقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أصول الفقه",
+            "order": 2.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أصول الفقه\"]",
+          "order": 3.0
+        }
+      },
       "id": "bf7c064d-2d5f-48da-bfa0-ed1e2dd8d489",
       "title": "مذكرة أدلة الأحكام",
-      "path": "مقررات الجامعة/أصول الفقه/مذكرة أدلة الأحكام.md",
+      "path": "مقررات الجامعة/أصول الفقه/مذكرة أدلة الأحكام-a45dbc3bc2.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أصول الفقه/مذكرة أدلة الأحكام.md",
@@ -159,9 +465,29 @@
       "lesson": null
     },
     "d21d7acb-a6a9-4c66-bd9d-737fae3135da": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "فقه",
+            "order": 7.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+          "order": 1.0
+        }
+      },
       "id": "d21d7acb-a6a9-4c66-bd9d-737fae3135da",
       "title": "أخصر المختصرات",
-      "path": "مقررات الجامعة/فقه/أخصر المختصرات.md",
+      "path": "مقررات الجامعة/فقه/أخصر المختصرات-25cd00e593.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/فقه/أخصر المختصرات.md",
@@ -171,9 +497,29 @@
       "lesson": null
     },
     "e03e951c-1bd6-4848-a704-37bc4699a24e": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أحاديث الأحكام\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أحاديث الأحكام",
+            "order": 1.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أحاديث الأحكام\"]",
+          "order": 2.0
+        }
+      },
       "id": "e03e951c-1bd6-4848-a704-37bc4699a24e",
       "title": "مذكرة أحاديث الأحكام 2",
-      "path": "مقررات الجامعة/أحاديث الأحكام/مذكرة أحاديث الأحكام 2.md",
+      "path": "مقررات الجامعة/أحاديث الأحكام/مذكرة أحاديث الأحكام 2-9964e3bd04.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أحاديث الأحكام/مذكرة أحاديث الأحكام 2.md",
@@ -183,9 +529,30 @@
       "lesson": null
     },
     "e278af22-ba0f-44d7-83be-b8def8949fcc": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "فقه",
+            "order": 7.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+          "order": 4.0,
+          "fileName": "مذكرة فقه 4 للاختبار.md"
+        }
+      },
       "id": "e278af22-ba0f-44d7-83be-b8def8949fcc",
-      "title": "مذكرة فقه للاختبار",
-      "path": "مقررات الجامعة/فقه/مذكرة فقه للاختبار.md",
+      "title": "مذكرة فقه 4 للاختبار",
+      "path": "مقررات الجامعة/فقه/مذكرة فقه 4 للاختبار.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/فقه/مذكرة فقه للاختبار.md",
@@ -195,9 +562,29 @@
       "lesson": null
     },
     "e5833427-152a-4ec2-9096-96161d37eac2": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أصول الفقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أصول الفقه",
+            "order": 2.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أصول الفقه\"]",
+          "order": 2.0
+        }
+      },
       "id": "e5833427-152a-4ec2-9096-96161d37eac2",
       "title": "الخلاف والمناظرة",
-      "path": "مقررات الجامعة/أصول الفقه/الخلاف والمناظرة.md",
+      "path": "مقررات الجامعة/أصول الفقه/الخلاف والمناظرة-87ef3d76ea.md",
       "origin": {
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/أصول الفقه/الخلاف والمناظرة.md",
@@ -205,18 +592,6 @@
         "aliases": []
       },
       "lesson": null
-    },
-    "m0-notebook": {
-      "id": "m0-notebook",
-      "title": "دفتر التجربة",
-      "path": "Notes/دفتر التجربة-d4c022375c.md",
-      "origin": null,
-      "lesson": {
-        "videoId": "FdxZylJyi-w",
-        "title": "",
-        "positionSeconds": 665.137303,
-        "updatedAt": 0
-      }
     }
   },
   "assets": {
