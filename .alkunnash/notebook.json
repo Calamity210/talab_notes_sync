@@ -66,6 +66,44 @@
       },
       "lesson": null
     },
+    "21ad4193-3abf-47f3-8f4c-3ba391ef391a": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "فقه",
+            "order": 7.0
+          },
+          {
+            "id": "c7237a3b-f11f-4f89-a425-6af267f5315b",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "name": "بوصلة الحنبلي",
+            "order": 10.0
+          }
+        ],
+        "location": {
+          "folderId": "c7237a3b-f11f-4f89-a425-6af267f5315b",
+          "order": 1.0
+        }
+      },
+      "id": "21ad4193-3abf-47f3-8f4c-3ba391ef391a",
+      "title": "الفرق بين الفقيه والأصولي والفتوى والقضاء",
+      "path": "مقررات الجامعة/فقه/بوصلة الحنبلي/الفرق بين الفقيه والأصولي والفتوى والقضاء-2407ddfd5c.md",
+      "origin": null,
+      "lesson": {
+        "videoId": "XXBGlNuS4H0",
+        "title": "الفرق بين الفقيه والأصولي",
+        "positionSeconds": 456.841,
+        "updatedAt": 0
+      }
+    },
     "293cbe05-d80c-4c8c-b73b-3a9d229f0613": {
       "organization": {
         "folders": [
@@ -382,25 +420,6 @@
         "vaultId": "c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b",
         "path": "مقررات الجامعة/تفسير/تفسير آيات الأحكام 2.md",
         "sourceHash": "42c8aacd8138462b878ce4622d43a858dd5ed35a36f086721d3afa6ed703a8d6",
-        "aliases": []
-      },
-      "lesson": null
-    },
-    "7c9b4bcc-abf6-46c9-bb7f-d69746195c60": {
-      "organization": {
-        "folders": [],
-        "location": {
-          "folderId": null,
-          "order": 0.0
-        }
-      },
-      "id": "7c9b4bcc-abf6-46c9-bb7f-d69746195c60",
-      "title": "munazara_shinqeeti_research",
-      "path": "Notes/munazara_shinqeeti_research-64457ec148.md",
-      "origin": {
-        "vaultId": "4406ebab8ccf4d3e09470b575cc31b2de6be529704f5e66ea5207a474d461d14",
-        "path": "munazara_shinqeeti_research.md",
-        "sourceHash": "a8439bae9391bf12887aeba548b95799db62772566e195b1fdfe77ba0c7754fc",
         "aliases": []
       },
       "lesson": null
