@@ -136,6 +136,38 @@
       },
       "lesson": null
     },
+    "3305a2fd-c8d5-4646-b0c8-c722752afc63": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أنظمة",
+            "order": 4.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أنظمة\"]",
+          "order": 0.0
+        }
+      },
+      "id": "3305a2fd-c8d5-4646-b0c8-c722752afc63",
+      "title": "مدخل إلى القانون الدولي العام",
+      "path": "مقررات الجامعة/أنظمة/مدخل إلى القانون الدولي العام-de1523c833.md",
+      "origin": {
+        "vaultId": "2b8e46e273a2c6190cd7df32d635fb45d76ac4be95bbb2e3e61ac20f025b469b",
+        "path": "مدخل إلى القانون الدولي العام.md",
+        "sourceHash": "d22d4b59f96ba4921e98510a1ebfc92b55b0aef2197a95e5b90ad1580899abf7",
+        "aliases": []
+      },
+      "lesson": null
+    },
     "35076b8c-e308-43a4-b208-3113962af7f1": {
       "organization": {
         "folders": [
@@ -610,6 +642,13 @@
         "sourceHash": "c5e9997812073b7128184062edaacddad2d8ae14805c82dfd062dd45586c62f5",
         "aliases": []
       },
+      "lesson": null
+    },
+    "e5c7aebd-3b0c-490d-a503-99605cddbbda": {
+      "id": "e5c7aebd-3b0c-490d-a503-99605cddbbda",
+      "title": "نصوص",
+      "path": "Notes/نصوص-604d488373.md",
+      "origin": null,
       "lesson": null
     }
   },
