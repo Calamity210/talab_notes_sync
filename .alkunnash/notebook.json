@@ -136,6 +136,39 @@
       },
       "lesson": null
     },
+    "2a0fd016-4757-4936-accc-ac1820b08cc9": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أحاديث الأحكام\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "أحاديث الأحكام",
+            "order": 1.0
+          }
+        ],
+        "location": {
+          "folderId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/أحاديث الأحكام\"]",
+          "order": 0.0,
+          "fileName": "أحاديث الحفظ.md"
+        }
+      },
+      "id": "2a0fd016-4757-4936-accc-ac1820b08cc9",
+      "title": "أحاديث الحفظ",
+      "path": "مقررات الجامعة/أحاديث الأحكام/أحاديث الحفظ.md",
+      "origin": {
+        "vaultId": "f1ca139068bd52ea0963ee5edd19bd5b4e416b90bce39486bfc593038a584488",
+        "path": "DOC-20261130-WA0020..md",
+        "sourceHash": "67a552c528f44cc625cd972ff962c2c7eeacc48ed1acd51d80335dcb895b878b",
+        "aliases": []
+      },
+      "lesson": null
+    },
     "3305a2fd-c8d5-4646-b0c8-c722752afc63": {
       "organization": {
         "folders": [
@@ -456,6 +489,39 @@
       },
       "lesson": null
     },
+    "7d749892-7f53-44da-af88-c750ddf5654d": {
+      "organization": {
+        "folders": [
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "parentId": null,
+            "name": "مقررات الجامعة",
+            "order": 1.0
+          },
+          {
+            "id": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة\"]",
+            "name": "فقه",
+            "order": 7.0
+          },
+          {
+            "id": "c7237a3b-f11f-4f89-a425-6af267f5315b",
+            "parentId": "[\"c60256798b370cf1bb424b5082c6ddc69d2f58d3cb268e6d502df2c89901ac1b\",\"مقررات الجامعة/فقه\"]",
+            "name": "بوصلة الحنبلي",
+            "order": 10.0
+          }
+        ],
+        "location": {
+          "folderId": "c7237a3b-f11f-4f89-a425-6af267f5315b",
+          "order": 2.0
+        }
+      },
+      "id": "7d749892-7f53-44da-af88-c750ddf5654d",
+      "title": "نشأة المذهب الحنبلي",
+      "path": "مقررات الجامعة/فقه/بوصلة الحنبلي/نشأة المذهب الحنبلي-707c39a456.md",
+      "origin": null,
+      "lesson": null
+    },
     "bec30a09-e07e-4773-9a42-3dca145a2500": {
       "organization": {
         "folders": [
@@ -642,13 +708,6 @@
         "sourceHash": "c5e9997812073b7128184062edaacddad2d8ae14805c82dfd062dd45586c62f5",
         "aliases": []
       },
-      "lesson": null
-    },
-    "e5c7aebd-3b0c-490d-a503-99605cddbbda": {
-      "id": "e5c7aebd-3b0c-490d-a503-99605cddbbda",
-      "title": "نصوص",
-      "path": "Notes/نصوص-604d488373.md",
-      "origin": null,
       "lesson": null
     }
   },
