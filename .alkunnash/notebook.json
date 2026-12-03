@@ -361,6 +361,25 @@
       },
       "lesson": null
     },
+    "5bcf4fd9-922f-4274-a667-d516eb6b17be": {
+      "organization": {
+        "folders": [],
+        "location": {
+          "folderId": null,
+          "order": 0.0
+        }
+      },
+      "id": "5bcf4fd9-922f-4274-a667-d516eb6b17be",
+      "title": "النحو 3 — طيبة",
+      "path": "Notes/النحو 3 — طيبة-f0a6260467.md",
+      "origin": {
+        "vaultId": "4406ebab8ccf4d3e09470b575cc31b2de6be529704f5e66ea5207a474d461d14",
+        "path": "النحو 3 — طيبة.md",
+        "sourceHash": "a2534e886b234f3da4f557031ef5e9ae0f06d0e6ea5c55c8cd40ed9b4c72f72c",
+        "aliases": []
+      },
+      "lesson": null
+    },
     "64494d11-97b9-4eb5-9fbd-b523876edc1c": {
       "organization": {
         "folders": [
@@ -520,6 +539,25 @@
       "title": "نشأة المذهب الحنبلي",
       "path": "مقررات الجامعة/فقه/بوصلة الحنبلي/نشأة المذهب الحنبلي-707c39a456.md",
       "origin": null,
+      "lesson": null
+    },
+    "97a0a0ff-b08c-4a6a-8fd1-0eef0cd1cf65": {
+      "organization": {
+        "folders": [],
+        "location": {
+          "folderId": null,
+          "order": 0.0
+        }
+      },
+      "id": "97a0a0ff-b08c-4a6a-8fd1-0eef0cd1cf65",
+      "title": "النحو 3 — تعليمي",
+      "path": "Notes/النحو 3 — تعليمي-a7fd9595ab.md",
+      "origin": {
+        "vaultId": "4406ebab8ccf4d3e09470b575cc31b2de6be529704f5e66ea5207a474d461d14",
+        "path": "النحو 3 — تعليمي.md",
+        "sourceHash": "906220095c41e98b06cc22c8c73873b6a39d4caf5109aa6f58c7c31ddfb35fec",
+        "aliases": []
+      },
       "lesson": null
     },
     "bec30a09-e07e-4773-9a42-3dca145a2500": {
