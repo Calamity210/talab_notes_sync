@@ -1,0 +1,23 @@
+{
+  "format": "alkunnash-writing-book",
+  "version": 1,
+  "id": "c5d702dc-da43-4f9e-9452-140f0abd3cc7",
+  "title": "مختصر بداية المجتهد",
+  "author": "أعيان بن وسيم راجا",
+  "style": "taybah",
+  "revision": 9,
+  "updatedAt": 1797236055629,
+  "publication": {
+    "runningHeader": true,
+    "startPage": 1,
+    "numerals": "arabic",
+    "includeToc": true,
+    "tocTitle": "فهرس الموضوعات",
+    "tocDepth": 4,
+    "chapterPageBreak": true
+  },
+  "chapters": [
+    "b6296355-4eaa-4272-8b4f-684155fef736",
+    "3ad4601e-868a-4ecb-b173-196ddb7fe51d"
+  ]
+}

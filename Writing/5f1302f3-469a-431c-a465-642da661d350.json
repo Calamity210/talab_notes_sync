@@ -1,0 +1,146 @@
+{
+  "format": "alkunnash-writing-preview",
+  "version": 1,
+  "id": "5f1302f3-469a-431c-a465-642da661d350",
+  "title": "تيست",
+  "style": "talimi",
+  "revision": 20,
+  "updatedAt": 1797243527614,
+  "document": {
+    "blocks": [
+      {
+        "id": "a1b559a9-8b2b-46a9-bb78-784e3fda46dc",
+        "kind": "paragraph",
+        "marks": [
+          {
+            "from": 0,
+            "to": 5,
+            "type": "role",
+            "value": "label"
+          },
+          {
+            "from": 5,
+            "to": 14,
+            "type": "role",
+            "value": "def"
+          },
+          {
+            "from": 23,
+            "to": 31,
+            "type": "role",
+            "value": "term"
+          }
+        ],
+        "text": "شسيب شسيبشسيب شيسبشسيب شسيبشسيب"
+      }
+    ],
+    "recipe": {
+      "accent": "#1F5FA8",
+      "font": "Amiri",
+      "headingFont": "Amiri",
+      "heightMm": 245,
+      "leadingEm": 0.95,
+      "marginMm": 20,
+      "profile": {
+        "accentSoft": "#ecedeb",
+        "bodyFont": "Amiri",
+        "bottomEm": 0.73,
+        "calloutStyle": "tinted-box",
+        "definition": "#C0262D",
+        "displayFont": "Amiri",
+        "footnoteLineHeight": 1.75,
+        "footnoteRuleCm": 5,
+        "footnoteRuleColor": "#C9C2B3",
+        "footnoteSizePt": 12.5,
+        "headings": [
+          {
+            "afterPt": 14,
+            "align": "center",
+            "beforePt": 26,
+            "bottomEm": 0.5549999999999999,
+            "color": "#1F5FA8",
+            "font": "Amiri",
+            "ornament": "rule-under-thick",
+            "sizePt": 21.1640625,
+            "topEm": 1.0450000000000002
+          },
+          {
+            "afterPt": 8,
+            "align": "center",
+            "beforePt": 18,
+            "bottomEm": 0.5549999999999999,
+            "color": "#1F5FA8",
+            "font": "Amiri",
+            "ornament": "none",
+            "sizePt": 18.140625,
+            "topEm": 1.0450000000000002
+          },
+          {
+            "afterPt": 6,
+            "align": "right",
+            "beforePt": 14,
+            "bottomEm": 0.5549999999999999,
+            "color": "#1A1A1A",
+            "font": "Amiri",
+            "ornament": "accent-bar-under",
+            "sizePt": 16.62890625,
+            "topEm": 1.0450000000000002
+          },
+          {
+            "afterPt": 0,
+            "align": "run-in",
+            "beforePt": 8,
+            "bottomEm": 0.5549999999999999,
+            "color": "#1F5FA8",
+            "font": "Amiri",
+            "ornament": "none",
+            "sizePt": 16.125,
+            "topEm": 1.0450000000000002
+          },
+          {
+            "afterPt": 0,
+            "align": "run-in",
+            "beforePt": 6,
+            "bottomEm": 0.5549999999999999,
+            "color": "#1A1A1A",
+            "font": "Amiri",
+            "ornament": "none",
+            "sizePt": 16.125,
+            "topEm": 1.0450000000000002
+          }
+        ],
+        "id": "talimi",
+        "indentEm": 0,
+        "ink": "#1A1A1A",
+        "inkSoft": "#55524C",
+        "labelFont": "Amiri",
+        "lineHeight": 1.95,
+        "marginsMm": {
+          "bottom": 19,
+          "inner": 20,
+          "mirrored": true,
+          "outer": 40,
+          "top": 16
+        },
+        "ordered": "[{n}]",
+        "paper": "#FBF8F0",
+        "paragraphPt": 6,
+        "qawl": "#1F5FA8",
+        "quranColor": "#1E7A44",
+        "quranSizeRel": 1,
+        "rule": "#C9C2B3",
+        "tableFill": "#1F5FA8",
+        "tableInk": "#FFFFFF",
+        "tableSizeRel": 0.82,
+        "tableStyle": "grid",
+        "term": "#8B1E2D",
+        "topEm": 1.22
+      },
+      "quranFont": "KFGQPC HAFS Uthmanic Script",
+      "sizePt": 16.125,
+      "widthMm": 175
+    },
+    "revision": 61,
+    "source_scopes": true
+  }
+}
